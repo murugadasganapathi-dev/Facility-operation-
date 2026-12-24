@@ -1188,23 +1188,7 @@
       updateBellBadge();
       renderCurrentView();
     }
-
-    async function handleLogin(e) {
-      e.preventDefault();
-      const identifier = document.getElementById('loginUserInput').value.trim();
-      const passcode = document.getElementById('loginPassInput').value;
-      const errEl = document.getElementById('loginError');
-      const cardEl = document.getElementById('loginCard');
-      const btnEl = document.getElementById('loginBtn');
-      errEl.classList.remove('show');
-      cardEl.classList.remove('shake');
-
-      if (!identifier || !passcode) {
-        errEl.textContent = 'Please enter both username/email and passcode.';
-        errEl.classList.add('show');
-        cardEl.classList.add('shake');
-        return;
-      }
+    
     async function handleLogin(e) {
       e.preventDefault();
       const identifier = document.getElementById('loginUserInput').value.trim();
